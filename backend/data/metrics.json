@@ -1,0 +1,85 @@
+{
+  "fiscal_year": "FY2025-26 (April 1, 2025 - March 31, 2026) for all three companies",
+  "accounting_basis": "Consolidated figures under Ind AS unless stated otherwise",
+  "page_convention": "Page numbers are PDF page numbers (the page the PDF viewer opens), not the printed folio.",
+  "metrics": [
+    {
+      "id": "revenue",
+      "label": "Revenue from operations",
+      "unit": "₹ crore",
+      "chart": "bar",
+      "comparability": "Like-for-like: all three are consolidated revenue from operations in ₹ crore for FY2025-26.",
+      "values": [
+        {"company": "TCS", "value": 267021, "prev": 255324, "page": 35, "verify": "2,67,021",
+         "quote": "Revenue from operations 2,20,938 2,14,853 2,67,021 2,55,324", "basis": "Consolidated (Board's Report, financial results table)"},
+        {"company": "Infosys", "value": 178650, "prev": 162990, "page": 33, "verify": "1,78,650",
+         "quote": "Revenue from operations 1,48,819 1,36,592 9.0 1,78,650 1,62,990 9.6", "basis": "Consolidated (Board's Report, financial performance table)"},
+        {"company": "HCLTech", "value": 130144, "prev": 117055, "page": 138, "verify": "130,144",
+         "quote": "Revenue from operations 130,144 100.0% 117,055 100.0% 11.2%", "basis": "Consolidated (MD&A, results of operations)"}
+      ]
+    },
+    {
+      "id": "operating_margin",
+      "label": "Operating / EBIT margin",
+      "unit": "%",
+      "chart": "bar",
+      "comparability": "NOT strictly like-for-like: TCS reports operating margin excluding exceptional items, Infosys reports an ADJUSTED operating margin of 21.0% (its reported consolidated operating margin is 20.3% after the one-time Labour Codes impact; 21.9% on p81 is the STANDALONE figure), HCLTech reports EBIT margin (17.2%; 17.9% when adjusted for one-time restructuring, p106). Definitions are each company's own.",
+      "values": [
+        {"company": "TCS", "value": 25.0, "page": 24, "verify": "25.0%",
+         "quote": "In FY 2026, TCS reported an operating margin of 25.0%, an improvement of 70 basis points compared to FY 2025", "basis": "Operating margin (excl. exceptional items)"},
+        {"company": "Infosys", "value": 21.0, "page": 26, "verify": "21.0%",
+         "quote": "21.0% Adjusted operating margin", "basis": "Adjusted operating margin"},
+        {"company": "HCLTech", "value": 17.2, "page": 31, "verify": "17.2%",
+         "quote": "EBIT* was at ₹22,397 crores, at 17.2% of revenue", "basis": "EBIT margin"}
+      ]
+    },
+    {
+      "id": "headcount",
+      "label": "Employees (headcount) at March 31, 2026",
+      "unit": "employees",
+      "chart": "bar",
+      "comparability": "Year-end headcount as disclosed by each company. Infosys figure is its reported total employees; TCS figure is permanent employees on the rolls (p43, identical to the FY2026 headcount in its 10-year trend on p69); HCLTech figure is its global workforce.",
+      "values": [
+        {"company": "TCS", "value": 584519, "page": 43, "verify": "5,84,519",
+         "quote": "The number of permanent employees on the rolls of Company are 5,84,519.", "basis": "Permanent employees on the rolls (Board's Report); same figure as the FY2026 headcount in the 10-year trend on p69"},
+        {"company": "Infosys", "value": 328594, "page": 27, "verify": "3,28,594",
+         "quote": "3,28,594 Employees globally", "basis": "Employees globally"},
+        {"company": "HCLTech", "value": 227181, "page": 117, "verify": "227,181",
+         "quote": "As of March 31, 2026, our team comprises 227,181 employees across 60 countries", "basis": "Global workforce"}
+      ]
+    },
+    {
+      "id": "attrition",
+      "label": "Attrition rate FY2025-26",
+      "unit": "%",
+      "chart": "bar",
+      "comparability": "Definitions differ: TCS = voluntary IT-services attrition; Infosys = BRSR turnover rate of permanent employees, defined as voluntary attrition for IT services excluding BPM, products and platforms; HCLTech = IT-services voluntary attrition (LTM). Compare with care.",
+      "values": [
+        {"company": "TCS", "value": 13.7, "page": 55, "verify": "13.7%",
+         "quote": "voluntary IT services' attrition at 13.7% for FY 2026", "basis": "Voluntary IT services attrition"},
+        {"company": "Infosys", "value": 12.6, "page": 144, "verify": "12.6",
+         "quote": "Permanent employees 13.2 11.6 12.6 ... * Voluntary attrition for IT services excluding business process management services, products and platforms", "basis": "Turnover rate (voluntary, IT services) - BRSR"},
+        {"company": "HCLTech", "value": 12.5, "page": 117, "verify": "12.5%",
+         "quote": "Our IT services voluntary attrition rate stands at 12.5%", "basis": "IT services voluntary attrition (LTM)"}
+      ]
+    },
+    {
+      "id": "geography",
+      "label": "Revenue by geography (share of FY2025-26 revenue)",
+      "unit": "% of revenue",
+      "chart": "stacked",
+      "comparability": "Region definitions differ: TCS reports 'Americas' (incl. Latin America), Infosys 'North America', HCLTech 'USA' only (rest of the Americas falls in Rest of the World). Shares computed from ₹ crore values on the cited pages.",
+      "values": [
+        {"company": "TCS", "page": 225, "verify": "1,34,998", "basis": "Consolidated segment note (₹ crore)",
+         "quote": "Americas (1) 1,34,998 ... Europe (2) 87,467 ... India 15,775 ... Others 28,781 ... Total 2,67,021",
+         "parts": {"Americas / North America / USA": 134998, "Europe": 87467, "India": 15775, "Rest of World": 28781}},
+        {"company": "Infosys", "page": 334, "verify": "1,00,167", "basis": "Consolidated note, revenue by geography (₹ crore)",
+         "quote": "North America 1,00,167 94,397 Europe 57,454 48,595 India 5,102 5,014 Rest of the World 15,927 14,984 Total 1,78,650",
+         "parts": {"Americas / North America / USA": 100167, "Europe": 57454, "India": 5102, "Rest of World": 15927}},
+        {"company": "HCLTech", "page": 139, "verify": "72,206", "basis": "MD&A, revenue by geography (₹ crore)",
+         "quote": "United States of America (USA) 72,206 55.5% ... Europe 36,574 28.1% India* 3,941 3.0% Rest of the world 17,423 13.4%",
+         "parts": {"Americas / North America / USA": 72206, "Europe": 36574, "India": 3941, "Rest of World": 17423}}
+      ]
+    }
+  ]
+}
