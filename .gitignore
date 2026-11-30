@@ -1,0 +1,13 @@
+# secrets
+.env
+# large / generated
+pdf/*.pdf
+backend/data/index/
+build_index.log
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.vscode/
+server.log
